@@ -10,6 +10,6 @@
     "postinstall": "sh scripts/link-tauri.sh"
   },
   "dependencies": {
-    "pake-cli": "3.21.0"
+    "pake-cli": "3.23.0"
   }
 }
